@@ -1,16 +1,16 @@
-## Hi there 👋
+# HighZeeta
 
-<!--
-**kaimuber-gif/kaimuber-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+好奇心の赴くままに、幅広い分野に触れながら、いろいろなことに挑戦しています。
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **関心:** さまざまな分野の知識や新しい発見
+- **スタイル:** 広く学び、実際に試しながら、自分なりの理解を深める
+- **これから:** 経験を重ね、学んだことや気づきを少しずつ形にしていく
+
+## 好きなもの
+
+- お酒
+- 人との会話
+
+新しい視点に出会える会話を楽しんでいます。気軽に声をかけてもらえるとうれしいです。
